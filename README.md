@@ -11,7 +11,13 @@ A programmer for the AVR architecture microcontroller, specifically the Atmega32
 - You can either use the released `.uf2` binary file and drop it onto the Raspberry Pi Pico which has the compiled source code, or compile it yourself with the [Raspberry Pi Pico SDK for C/C++](https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html).
 
 ### Physical setup
-- You simply need to connect all the SPI and other relavent pins from the Raspberry Pi Pico to the ATmega Chip 
+- You simply need to connect all the SPI and other relavent pins from the Raspberry Pi Pico to the ATmega Chip
+- Pinout -
+ MOSI  19 
+  SCK 18
+  MISO 20
+  RESET17
+
 
 ### Programming
 - The tool is designed so that you can also program firmware using a serial port client, which you can do so by using a tool such as PuTTY and pasting in the hex of each individual byte of the firmware, each being followed by a space (" ") - after all hex bytes have been sent, press enter and the programmer will begin erasing and flashing the AVR controller.
