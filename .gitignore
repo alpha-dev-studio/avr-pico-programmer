@@ -156,8 +156,7 @@ vite.config.ts.timestamp-*
 .nx/workspace-data
 .nx/migrate-runs
 
-# CMake & Build directory (ignores everything inside your build/ folder)
-build/
+# CMake & Build directory 
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
@@ -179,12 +178,12 @@ compile_commands.json
 *.map
 *.dis
 
-# VS Code workspace settings (keep if you want to share debug/task configs)
-.vscode/*
+# VS Code workspace settings 
 !.vscode/extensions.json
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
+pico/.vscode/
 
 # OS files
 .DS_Store
