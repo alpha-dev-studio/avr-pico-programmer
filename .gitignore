@@ -155,3 +155,37 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# CMake & Build directory (ignores everything inside your build/ folder)
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# Compiled binaries & firmware outputs (if generated outside build/)
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.elf
+*.bin
+*.hex
+*.uf2
+*.map
+*.dis
+
+# VS Code workspace settings (keep if you want to share debug/task configs)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# OS files
+.DS_Store
+Thumbs.db
